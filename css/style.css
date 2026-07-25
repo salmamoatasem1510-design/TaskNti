@@ -1,0 +1,51 @@
+.lines{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.line1,
+.line3{
+    width: 80px;
+    height: 2px;
+    background: #ff305b;
+}
+
+.line2{
+    width: 140px;
+    height: 2px;
+    background: #ff305b;
+}
+
+
+footer{
+    background:#333;
+}
+
+footer a{
+    font-size:20px;
+    transition:0.3s;
+}
+
+footer a:hover{
+    color:#ff305b !important;
+}
+
+footer span{
+    color:#ff305b !important;
+}
+.hov{
+    transition:0.3s;
+    /* color: #ff305b; */
+}
+.hov:hover{
+    transition:0.3s;
+    color: lightgray !important;
+    cursor: pointer;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+    transition: color .3s;
+}
